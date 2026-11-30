@@ -22,14 +22,15 @@ let d = '9c3fad15-3a8c-4eba-bb4e-ec65d5cf5306',
     church: `${h}/church.webp`,
     landscape: `${h}/landscape.webp`,
   },
-  f = '2026-11-28T12:15:00+05:30',
+  f = '2027-01-11T13:00:00+05:30',
   m = Date.parse(f),
   g = {
-    title: 'Engagement — Ayswarya & Akhil',
-    start: new Date(f),
-    end: new Date('2026-11-28T14:15:00+05:30'),
-    location: 'Holy Magi Forane Church, Muvattupuzha, Kerala',
-    details: 'The engagement of Ayswarya Alex & Akhil Roy. Reception to follow.',
+    title: 'Wedding — Jay & Pinal',
+    start: new Date('2027-01-10T10:00:00+05:30'),
+    end: new Date('2027-01-11T15:00:00+05:30'),
+    location: 'J.M.D. Resort, Mandav, District Dhar, Madhya Pradesh',
+    details:
+      'The wedding of Jay Mandot & Pinal Mandovra.\n\nSunday, 10 January 2027\n10:00 AM – Ganesh Puja & Chak\n1:00 PM – Ring Ceremony & Carnival\n6:00 PM onwards – Reception & Dinner\n10:00 PM – DJ Night\n\nMonday, 11 January 2027\n10:00 AM – Baraat\n1:00 PM – Wedding Ceremony',
     uid: `${d}-main@zetron.tech`,
   },
   u = '#4a3a2e',
@@ -876,7 +877,7 @@ function ai({ onBegin: a, onDone: e }) {
             (0, n.jsx)('div', {
               className: 'aa-card',
               'aria-hidden': !0,
-              children: (0, n.jsx)('img', { src: p.cross, alt: '', draggable: !1 }),
+              children: (0, n.jsx)('img', { src: p.floral, alt: '', draggable: !1 }),
             }),
             (0, n.jsx)('div', {
               className: 'aa-pocket',
@@ -900,7 +901,7 @@ function ai({ onBegin: a, onDone: e }) {
                     letterSpacing: '.04em',
                   },
                   children: [
-                    'A',
+                    'J',
                     (0, n.jsx)('span', {
                       style: {
                         fontStyle: 'italic',
@@ -911,7 +912,7 @@ function ai({ onBegin: a, onDone: e }) {
                       },
                       children: '&',
                     }),
-                    'A',
+                    'P',
                   ],
                 }),
                 (0, n.jsx)('div', {
@@ -922,7 +923,7 @@ function ai({ onBegin: a, onDone: e }) {
                 (0, n.jsx)('p', {
                   className: 'aa-cin',
                   style: { ...$(1.55), ...d(2.9, 0.34, y) },
-                  children: '28 November 2026',
+                  children: '10 – 11 January 2027',
                 }),
                 (0, n.jsx)('div', {
                   className: 'aa-tap',
@@ -961,7 +962,7 @@ function ai({ onBegin: a, onDone: e }) {
                         (0, n.jsx)('p', {
                           className: 'aa-cin',
                           style: { ...$(0.8), ...d(3.1, 0.5, u) },
-                          children: 'Engagement',
+                          children: 'Wedding',
                         }),
                         (0, n.jsx)('p', {
                           className: 'aa-cin',
@@ -1243,7 +1244,7 @@ function as({ onReveal: a }) {
     role: 'button',
     tabIndex: 0,
     'aria-label': o
-      ? 'Saturday, 28 November 2026 at 12:15 PM'
+      ? 'Monday, 11 January 2027 at 1:00 PM'
       : 'Scratch the gold to reveal the date — or press Enter',
     onKeyDown: (a) => {
       o || ('Enter' !== a.key && ' ' !== a.key) || (a.preventDefault(), m())
@@ -1253,7 +1254,7 @@ function as({ onReveal: a }) {
         className: `aa-dateblock${o ? ' on' : ''}`,
         'aria-hidden': !o,
         children: [
-          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: 'November' }),
+          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: 'January' }),
           (0, n.jsx)('p', {
             className: 'aa-foiltext',
             style: {
@@ -1263,11 +1264,11 @@ function as({ onReveal: a }) {
               lineHeight: 0.95,
               margin: `${w(0.4)} 0 ${w(0.2)}`,
             },
-            children: '28',
+            children: '11',
           }),
-          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: '2026' }),
+          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: '2027' }),
           (0, n.jsx)(G, { w: 11, gap: 1.8, animate: !1 }),
-          (0, n.jsx)('p', { style: S(3, 0.42, y), children: 'Saturday' }),
+          (0, n.jsx)('p', { style: S(3, 0.42, y), children: 'Monday' }),
           (0, n.jsx)('p', {
             style: {
               fontFamily: j,
@@ -1278,7 +1279,7 @@ function as({ onReveal: a }) {
               color: u,
               margin: `${w(0.4)} 0 0`,
             },
-            children: '12:15 PM',
+            children: '1:00 PM',
           }),
         ],
       }),
@@ -1407,7 +1408,7 @@ function al() {
   return (0, n.jsx)('div', {
     className: 'aa-tab',
     role: 'timer',
-    'aria-label': 'Countdown to the engagement',
+    'aria-label': 'Countdown to the wedding',
     children: i.map(([a, e]) =>
       (0, n.jsxs)(
         'div',
@@ -1467,7 +1468,7 @@ function ad() {
       if (null === t) return void p('Please let us know if you can attend.')
       ;(p(''), c('sending'))
       try {
-        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Ayswarya & Akhil's engagement`
+        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Jay & Pinal's wedding`
         ;(window.open(`https://wa.me/${RSVP_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'), c('done'))
       } catch {
         ;(p('Network error — please check your connection and try again.'), c('idle'))
@@ -1830,16 +1831,6 @@ function af({ delay: a }) {
         children: [
           e(!1),
           e(!0),
-          (0, n.jsx)('path', {
-            className: 'aa-path',
-            pathLength: 1,
-            style: $(a + 1.2),
-            d: 'M60 1V19M54.5 6.5H65.5',
-            fill: 'none',
-            stroke: b,
-            strokeWidth: '1.1',
-            strokeLinecap: 'round',
-          }),
         ],
       }),
       (0, n.jsxs)('p', {
@@ -1858,15 +1849,100 @@ function af({ delay: a }) {
           letterSpacing: '.04em',
         },
         children: [
-          'A',
+          'J',
           (0, n.jsx)('span', {
             style: { fontStyle: 'italic', fontSize: '.55em', color: b, margin: '0 .22em' },
             children: '&',
           }),
-          'A',
+          'P',
         ],
       }),
     ],
+  })
+}
+let am = [
+  [
+    'Sunday · 10 January 2027',
+    [
+      ['10:00 AM', 'Ganesh Puja & Chak'],
+      ['1:00 PM', 'Ring Ceremony & Carnival'],
+      ['6:00 PM onwards', 'Reception & Dinner'],
+      ['10:00 PM', 'DJ Night'],
+    ],
+  ],
+  [
+    'Monday · 11 January 2027',
+    [
+      ['10:00 AM', 'Baraat'],
+      ['1:00 PM', 'Wedding Ceremony'],
+    ],
+  ],
+]
+function ag() {
+  let a = 0.9
+  return (0, n.jsx)('div', {
+    style: { width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' },
+    children: am.map(([e, t], i) =>
+      (0, n.jsxs)(
+        'div',
+        {
+          style: { width: '100%', marginTop: i ? w(3.4) : 0 },
+          children: [
+            (0, n.jsx)(B, {
+              size: 2.6,
+              track: 0.3,
+              color: x,
+              delay: a + 1.2 * i,
+              style: { marginBottom: w(1.2) },
+              children: e,
+            }),
+            t.map(([e, t], r) =>
+              (0, n.jsxs)(
+                'div',
+                {
+                  className: 'aa-r',
+                  style: {
+                    ...$(a + 1.2 * i + 0.25 + 0.15 * r),
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    marginTop: r ? w(1.3) : 0,
+                  },
+                  children: [
+                    (0, n.jsx)('span', {
+                      style: {
+                        fontFamily: j,
+                        fontWeight: 600,
+                        fontSize: w(2.2),
+                        letterSpacing: '.24em',
+                        paddingLeft: '.24em',
+                        textTransform: 'uppercase',
+                        color: y,
+                        lineHeight: 1.4,
+                      },
+                      children: e,
+                    }),
+                    (0, n.jsx)('span', {
+                      style: {
+                        fontFamily: j,
+                        fontStyle: 'italic',
+                        fontWeight: 500,
+                        fontSize: w(4.4),
+                        color: u,
+                        lineHeight: 1.25,
+                      },
+                      children: t,
+                    }),
+                  ],
+                },
+                e + t,
+              ),
+            ),
+          ],
+        },
+        e,
+      ),
+    ),
   })
 }
 export const WEDDING_ID = d
@@ -1928,48 +2004,56 @@ export default function () {
       className: 'aa-root',
       children: [
         (0, n.jsx)('style', { children: L }),
-        (0, n.jsx)(l.default, { slug: 'ayswarya-akhil' }),
+        (0, n.jsx)(l.default, { slug: 'jay-pinal' }),
         !a && (0, n.jsx)(ai, { onBegin: r, onDone: d }),
         (0, n.jsx)(_, {}),
         (0, n.jsxs)('main', {
           children: [
             (0, n.jsx)(q, {
               id: 'aa-reveal',
-              art: p.cross,
-              overlays: (0, n.jsx)(Q, {}),
+              art: p.floral,
               label: 'The invitation',
               eager: !0,
               children: (0, n.jsxs)(J, {
-                top: 24,
-                bottom: 22.5,
+                top: 13,
+                bottom: 15,
                 children: [
-                  (0, n.jsx)(Y, { text: '“Where you go, I will go;', delay: 0.2 }),
-                  (0, n.jsx)(Y, { text: 'where you lodge, I will lodge.”', delay: 0.9 }),
+                  (0, n.jsx)(B, { size: 2.5, track: 0.24, color: x, delay: 0.1, children: '|| Shri Ganeshaya Namah ||' }),
                   (0, n.jsx)(B, {
-                    size: 2.6,
-                    track: 0.34,
-                    color: x,
-                    delay: 1.6,
-                    style: { marginTop: w(1.4) },
-                    children: 'Ruth 1:16',
+                    size: 2.2,
+                    track: 0.18,
+                    color: y,
+                    delay: 0.3,
+                    style: { marginTop: w(0.8), lineHeight: 1.8 },
+                    children: '|| Shri Adinathaya Namah || Shri Mahaviraya Namah ||',
                   }),
-                  (0, n.jsx)(G, { w: 18, delay: 1.9, gap: 3.4 }),
+                  (0, n.jsxs)(O, {
+                    size: 3.6,
+                    delay: 0.6,
+                    style: { marginTop: w(1.4), lineHeight: 1.5 },
+                    children: [
+                      '|| Mangalam Bhagwan Viro, Mangalam Gautam Prabhu,',
+                      (0, n.jsx)('br', {}),
+                      'Mangalam Sthulibhadraya, Jain Dharmastu Mangalam ||',
+                    ],
+                  }),
+                  (0, n.jsx)(G, { w: 18, delay: 1.2, gap: 3 }),
                   (0, n.jsx)(B, {
                     size: 2.7,
                     track: 0.32,
-                    delay: 2.2,
-                    children: 'Together with their family',
+                    delay: 1.6,
+                    children: 'Together with their families',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Ayswarya Alex', size: 7.2, delay: 2.5 }),
-                  (0, n.jsx)(X, { size: 9, delay: 3.2, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Akhil Roy', size: 7.2, delay: 3.6 }),
+                  (0, n.jsx)(H, { text: 'Jay Mandot', size: 6.8, delay: 1.9 }),
+                  (0, n.jsx)(X, { size: 9, delay: 2.6, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
+                  (0, n.jsx)(H, { text: 'Pinal Mandovra', size: 6.8, delay: 3 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
                     track: 0.28,
                     color: y,
-                    delay: 4.2,
+                    delay: 3.8,
                     style: { lineHeight: 1.95 },
                     children: ['Request the pleasure of', (0, n.jsx)('br', {}), 'your company at their'],
                   }),
@@ -1977,9 +2061,9 @@ export default function () {
                     size: 3.4,
                     track: 0.46,
                     color: x,
-                    delay: 4.5,
+                    delay: 4.1,
                     style: { marginTop: w(0.8) },
-                    children: 'Engagement',
+                    children: 'Wedding',
                   }),
                 ],
               }),
@@ -1988,13 +2072,13 @@ export default function () {
               id: 'aa-date',
               art: p.foil,
               overlays: (0, n.jsx)(U, {}),
-              label: 'The engagement date',
+              label: 'The wedding date',
               eager: !0,
               children: (0, n.jsxs)(J, {
                 top: 20,
                 bottom: 16,
                 children: [
-                  (0, n.jsx)(B, { size: 3, track: 0.46, color: x, delay: 0.1, children: 'The Engagement' }),
+                  (0, n.jsx)(B, { size: 3, track: 0.46, color: x, delay: 0.1, children: 'The Wedding' }),
                   (0, n.jsx)(G, { w: 16, delay: 0.4, gap: 2.6 }),
                   (0, n.jsx)(as, { onReveal: () => i(!0) }),
                   (0, n.jsx)('div', {
@@ -2014,7 +2098,7 @@ export default function () {
                               style: { ...$(0.5), marginTop: w(2.6) },
                               children: (0, n.jsx)(c.AddToCalendar, {
                                 event: g,
-                                fileName: 'ayswarya-akhil-engagement',
+                                fileName: 'jay-pinal-wedding',
                                 accent: x,
                                 color: x,
                                 bg: 'rgba(250,244,235,.7)',
@@ -2039,13 +2123,31 @@ export default function () {
               }),
             }),
             (0, n.jsx)(q, {
+              id: 'aa-schedule',
+              art: p.floral,
+              flip: 'x',
+              label: 'Mangalik Palon Ka Safar',
+              children: (0, n.jsxs)(J, {
+                top: 12,
+                bottom: 11,
+                wash: !0,
+                children: [
+                  (0, n.jsx)(B, { size: 2.6, track: 0.4, delay: 0.1, children: 'Mangalik Palon Ka Safar' }),
+                  (0, n.jsx)(X, { size: 8.4, delay: 0.3, children: 'Wedding Festivities' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.6, gap: 2.6 }),
+                  (0, n.jsx)(ag, {}),
+                ],
+              }),
+            }),
+            (0, n.jsx)(q, {
               id: 'aa-venue',
-              art: p.church,
-              overlays: (0, n.jsx)(aa, {}),
+              art: p.landscape,
+              overlays: (0, n.jsx)(ae, {}),
               label: 'Venue',
               children: (0, n.jsxs)(J, {
-                top: 12.5,
-                bottom: 31,
+                top: 15,
+                bottom: 45,
+                wash: !0,
                 children: [
                   (0, n.jsx)(B, { size: 3, track: 0.52, color: x, delay: 0.1, children: 'Venue' }),
                   (0, n.jsx)(G, { w: 14, delay: 0.35, gap: 2.4 }),
@@ -2057,29 +2159,27 @@ export default function () {
                       children: (0, n.jsx)(V, { size: w(8) }),
                     }),
                   }),
-                  (0, n.jsx)(H, { text: 'Holy Magi', size: 6.6, delay: 0.9, step: 0.05 }),
-                  (0, n.jsx)(H, { text: 'Forane Church', size: 6.6, delay: 1.3, step: 0.05 }),
+                  (0, n.jsx)(H, { text: 'J.M.D. Resort', size: 6.6, delay: 0.9, step: 0.05 }),
                   (0, n.jsx)(B, {
                     size: 3,
                     track: 0.46,
                     color: x,
-                    delay: 2,
+                    delay: 1.6,
                     style: { marginTop: w(1.4) },
-                    children: 'Muvattupuzha',
+                    children: 'Mandav',
+                  }),
+                  (0, n.jsx)(O, {
+                    size: 3.9,
+                    delay: 1.9,
+                    children: 'District Dhar, Madhya Pradesh',
                   }),
                   (0, n.jsxs)('a', {
-                    href: 'https://maps.app.goo.gl/W3qsSYBG8iU2F17r7',
+                    href: 'https://www.google.com/maps/search/?api=1&query=J.M.D.+Resort+Mandav+Dhar+Madhya+Pradesh',
                     target: '_blank',
                     rel: 'noopener noreferrer',
                     className: 'aa-pill aa-r',
-                    style: { ...$(2.4), marginTop: w(4.6) },
+                    style: { ...$(2.4), marginTop: w(4) },
                     children: [(0, n.jsx)(V, { size: w(3.6) }), 'View on map'],
-                  }),
-                  (0, n.jsx)(X, {
-                    size: 8.6,
-                    delay: 3,
-                    style: { marginTop: w(4.6) },
-                    children: 'Reception to follow',
                   }),
                 ],
               }),
@@ -2097,8 +2197,8 @@ export default function () {
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Bride’s Parents', 'Alex P James & Laly Paul', 'Parakattel House, Muvattupuzha', 1.9],
-                    ['Groom’s Parents', 'Roy Thomas & Kavitha Pious', 'Kavitha, Kollam', 3.9],
+                    ['Groom', 'Jay Mandot', 'Son of Sanjay Mandot & Nirmala Mandot', 1.9],
+                    ['Bride', 'Pinal Mandovra', 'Daughter of Pawan Mandovra & Indira Mandovra', 3.9],
                   ].map(([a, e, t, i], r) =>
                     (0, n.jsxs)(
                       'div',
@@ -2117,32 +2217,9 @@ export default function () {
                           (0, n.jsxs)(O, {
                             size: 3.9,
                             delay: i + 0.5 + 0.045 * e.length,
-                            children: ['(', t, ')'],
+                            children: t,
                           }),
                         ],
-                      },
-                      a,
-                    ),
-                  ),
-                  (0, n.jsx)(G, { w: 10, delay: 6, gap: 3 }),
-                  (0, n.jsx)(B, {
-                    size: 2.5,
-                    track: 0.42,
-                    color: x,
-                    delay: 6.2,
-                    children: 'Sharing the Happiness',
-                  }),
-                  ['Arya Alex, Don George Alex,', 'Arsha Roy and John Christo Geevarghese'].map((a, e) =>
-                    (0, n.jsx)(
-                      H,
-                      {
-                        text: a,
-                        size: 4.3,
-                        caps: !1,
-                        track: 0,
-                        delay: 6.5 + +e,
-                        step: 0.035,
-                        style: { margin: `${w(e ? 0.2 : 1)} 0 0`, lineHeight: 1.4 },
                       },
                       a,
                     ),
@@ -2181,55 +2258,6 @@ export default function () {
             }),
             (0, n.jsx)(c.ScrollIndicatorMarker, {}),
             (0, n.jsx)(q, {
-              id: 'aa-wedding',
-              art: p.landscape,
-              overlays: (0, n.jsx)(ae, {}),
-              label: 'The wedding',
-              children: (0, n.jsxs)(J, {
-                top: 17,
-                bottom: 45,
-                wash: !0,
-                children: [
-                  (0, n.jsx)(B, {
-                    size: 2.6,
-                    track: 0.3,
-                    color: y,
-                    delay: 0.1,
-                    children: 'Wedding will be solemnized at',
-                  }),
-                  (0, n.jsx)('div', { style: { height: w(2.2) } }),
-                  (0, n.jsx)(H, { text: 'Infant Jesus', size: 6.4, delay: 0.4, step: 0.05 }),
-                  (0, n.jsx)(H, { text: 'Cathedral', size: 6.4, delay: 0.9, step: 0.05 }),
-                  (0, n.jsx)(B, {
-                    size: 2.9,
-                    track: 0.42,
-                    color: x,
-                    delay: 1.4,
-                    style: { marginTop: w(1.4) },
-                    children: 'Thangassery, Kollam',
-                  }),
-                  (0, n.jsxs)(O, {
-                    size: 4.8,
-                    delay: 1.7,
-                    color: u,
-                    style: { marginTop: w(1.8) },
-                    children: [
-                      'on December 28',
-                      (0, n.jsx)('span', {
-                        style: { fontSize: '.62em', verticalAlign: '.5em' },
-                        children: 'th',
-                      }),
-                      ', 2026',
-                    ],
-                  }),
-                  (0, n.jsx)(ah, { delay: 2.1 }),
-                  (0, n.jsx)(X, { size: 6.8, delay: 2.7, children: 'Two hearts,' }),
-                  (0, n.jsx)(X, { size: 6.8, delay: 3.2, children: 'Two journeys,' }),
-                  (0, n.jsx)(X, { size: 6.8, delay: 3.7, children: 'One homeward song.' }),
-                ],
-              }),
-            }),
-            (0, n.jsx)(q, {
               id: 'aa-closing',
               art: p.floral,
               flip: 'y',
@@ -2251,14 +2279,14 @@ export default function () {
                     ],
                   }),
                   (0, n.jsx)(G, { w: 14, delay: 1.9, gap: 3 }),
-                  (0, n.jsx)(X, { size: 10, delay: 2.2, children: 'Ayswarya & Akhil' }),
+                  (0, n.jsx)(X, { size: 10, delay: 2.2, children: 'Jay & Pinal' }),
                   (0, n.jsx)(B, {
                     size: 2.6,
                     track: 0.46,
                     color: x,
                     delay: 3,
                     style: { marginTop: w(1.2) },
-                    children: '28 · 11 · 2026',
+                    children: '11 · 01 · 2027',
                   }),
                 ],
               }),
