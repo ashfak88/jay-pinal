@@ -1989,7 +1989,15 @@ let fam1 = [
       'Maternal Side',
       ['Shahji Shriman Vinodkumarji, Lalitkumarji', 'son of Late Mangilalji Parmar, Indore'],
     ],
-    ['Mithi Manohar', ['Laveya, Khushi']],
+    [
+      'Sweet Persuasion',
+      [
+        "You'll have to dance, you'll have to sing,",
+        "you'll definitely have to come",
+        "to our brother's wedding.",
+        'Lavya, Khushi',
+      ],
+    ],
     ['Special Request', ['Tanish, Raghav, Daksh, Arham, Fiona,', 'Preesha, Ishvik, Avani']],
   ]
 function FamList({ items: a, delay: e = 0, size: sz = 3.5, gap: gp = 3.2 }) {
