@@ -1968,16 +1968,10 @@ let fam1 = [
         'Manoj – Preeti Mandot, Ajay – Priyanka Mandot',
         'Rahul – Henal Mandot',
         'Nanda Jain, Twinkle – Milankumar Parikh',
-        'Kenny – Saurabhji Parwal',
         'Mihika – Ketanji Toshniwal',
+        'Kenny – Saurabhji Parwal',
         'Priyanshi – Ayushji Lalwani',
       ],
-    ],
-  ],
-  fam2 = [
-    [
-      'Maternal Side',
-      ['Shahji Shriman Vinodkumarji, Lalitkumarji', 'son of Late Mangilalji Parmar, Indore'],
     ],
     [
       'Samadhi Pravar',
@@ -1989,16 +1983,23 @@ let fam1 = [
         'and the entire Mandowara family, Depalpur',
       ],
     ],
+  ],
+  fam2 = [
+    [
+      'Maternal Side',
+      ['Shahji Shriman Vinodkumarji, Lalitkumarji', 'son of Late Mangilalji Parmar, Indore'],
+    ],
+    ['', ['Mithi Manohar', 'Laveya, Khushi']],
     ['Special Request', ['Tanish, Raghav, Daksh, Arham, Fiona,', 'Preesha, Ishvik, Avani']],
   ]
-function FamList({ items: a, delay: e = 0 }) {
+function FamList({ items: a, delay: e = 0, size: sz = 3.5, gap: gp = 3.2 }) {
   return (0, n.jsx)('div', {
     style: { width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' },
     children: a.map(([a, t], i) =>
       (0, n.jsxs)(
         'div',
         {
-          style: { marginTop: i ? w(3.2) : 0, width: '100%' },
+          style: { marginTop: i ? w(gp) : 0, width: '100%' },
           children: [
             a &&
               (0, n.jsx)(B, {
@@ -2013,7 +2014,7 @@ function FamList({ items: a, delay: e = 0 }) {
               (0, n.jsx)(
                 O,
                 {
-                  size: 3.5,
+                  size: sz,
                   delay: e + 0.5 * i + 0.15 + 0.08 * t,
                   color: u,
                   style: { lineHeight: 1.45, marginTop: t ? w(0.5) : 0 },
@@ -2298,7 +2299,7 @@ export default function () {
                       'Groom',
                       'Jay',
                       [
-                        'Great-grandson of\nMrs. Sushila & Late Amritlal Mandot',
+                        'Great-grandson of\nMrs. Sushila & Late Amratlalji Mandot',
                         'Son of\nMrs. Nirmala & Mr. Sanjay Mandot (Indore)',
                       ],
                       1.9,
@@ -2353,13 +2354,13 @@ export default function () {
               flip: 'x',
               label: 'Heartfelt Requestee',
               children: (0, n.jsxs)(J, {
-                top: 9,
-                bottom: 24,
+                top: 7,
+                bottom: 14,
                 wash: !0,
                 children: [
-                  (0, n.jsx)(X, { size: 8.4, delay: 0.2, children: 'Heartfelt Requestee' }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.5, gap: 2.2 }),
-                  (0, n.jsx)(FamList, { delay: 0.7, items: fam1 }),
+                  (0, n.jsx)(X, { size: 7.6, delay: 0.2, children: 'Heartfelt Requestee' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.5, gap: 1.8 }),
+                  (0, n.jsx)(FamList, { delay: 0.7, items: fam1, size: 3.1, gap: 2.4 }),
                 ],
               }),
             }),
