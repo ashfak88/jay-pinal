@@ -30,7 +30,7 @@ let d = '9c3fad15-3a8c-4eba-bb4e-ec65d5cf5306',
     end: new Date('2027-01-11T15:00:00+05:30'),
     location: 'J.M.D. Resort, Mandav, District Dhar, Madhya Pradesh',
     details:
-      'The wedding of Jay Mandot & Pinal Mandovra.\n\nSunday, 10 January 2027\n10:00 AM – Ganesh Puja & Chak\n1:00 PM – Ring Ceremony & Carnival\n6:00 PM onwards – Reception & Dinner\n10:00 PM – DJ Night\n\nMonday, 11 January 2027\n10:00 AM – Baraat\n1:00 PM – Wedding Ceremony',
+      'The wedding of Jay & Pinal.\n\nSunday, 10 January 2027\n10:00 AM – Ganesh Puja & Chak\n1:00 PM – Ring Ceremony & Carnival\n6:00 PM onwards – Reception & Dinner\n10:00 PM – DJ Night\n\nMonday, 11 January 2027\n10:00 AM – Baraat\n1:00 PM – Wedding Ceremony',
     uid: `${d}-main@zetron.tech`,
   },
   u = '#4a3a2e',
@@ -1878,22 +1878,22 @@ let am = [
     ],
   ],
 ]
-function ag() {
+function ag({ day: D }) {
   let a = 0.9
   return (0, n.jsx)('div', {
     style: { width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' },
-    children: am.map(([e, t], i) =>
+    children: [am[D]].map(([e, t], i) =>
       (0, n.jsxs)(
         'div',
         {
           style: { width: '100%', marginTop: i ? w(3.4) : 0 },
           children: [
             (0, n.jsx)(B, {
-              size: 2.6,
+              size: 3.1,
               track: 0.3,
               color: x,
               delay: a + 1.2 * i,
-              style: { marginBottom: w(1.2) },
+              style: { marginBottom: w(2.6) },
               children: e,
             }),
             t.map(([e, t], r) =>
@@ -1906,14 +1906,14 @@ function ag() {
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
-                    marginTop: r ? w(1.3) : 0,
+                    marginTop: r ? w(2.8) : 0,
                   },
                   children: [
                     (0, n.jsx)('span', {
                       style: {
                         fontFamily: j,
                         fontWeight: 600,
-                        fontSize: w(2.2),
+                        fontSize: w(2.6),
                         letterSpacing: '.24em',
                         paddingLeft: '.24em',
                         textTransform: 'uppercase',
@@ -1927,7 +1927,7 @@ function ag() {
                         fontFamily: j,
                         fontStyle: 'italic',
                         fontWeight: 500,
-                        fontSize: w(4.4),
+                        fontSize: w(5.4),
                         color: u,
                         lineHeight: 1.25,
                       },
@@ -1941,6 +1941,90 @@ function ag() {
           ],
         },
         e,
+      ),
+    ),
+  })
+}
+let fam1 = [
+    [
+      '',
+      [
+        'Sushila – Late Amratlalji Mandot',
+        'Pradeep – Urmila Mandot',
+        'Sanjay – Nirmala Mandot',
+        'Harsh – Akanksha Mandot',
+        'Gautam Mandot',
+      ],
+    ],
+    [
+      'Paternal Side',
+      [
+        'Mr. Shantilalji Mandot, Mrs. Sushila Mandot',
+        'Mr. Phoolchandji – Rajkamal Mandot',
+        'Mr. Vardhmanji – Alka Mandot',
+        'Saroj – Late Shri Manklalaji Nimja',
+        'Rajal – Shri Narendrakumarji Rathore',
+        'Rajesh – Preeti Laddha, Vinod – Sheetal Mandot',
+        'Manoj – Preeti Mandot, Ajay – Priyanka Mandot',
+        'Rahul – Henal Mandot',
+        'Nanda Jain, Twinkle – Milankumar Parikh',
+        'Kenny – Saurabhji Parwal',
+        'Mihika – Ketanji Toshniwal',
+        'Priyanshi – Ayushji Lalwani',
+      ],
+    ],
+  ],
+  fam2 = [
+    [
+      'Maternal Side',
+      ['Shahji Shriman Vinodkumarji, Lalitkumarji', 'son of Late Mangilalji Parmar, Indore'],
+    ],
+    [
+      'Samadhi Pravar',
+      [
+        'Shahji, Shriman Ramanlalji, Vijaykumarji,',
+        'Virendrakumarji, Satishkumarji, Pawankumarji,',
+        'Pankajkumarji, Paragji, Viragji, Viralji,',
+        'Parvji Mandowara',
+        'and the entire Mandowara family, Depalpur',
+      ],
+    ],
+    ['Special Request', ['Tanish, Raghav, Daksh, Arham, Fiona,', 'Preesha, Ishvik, Avani']],
+  ]
+function FamList({ items: a, delay: e = 0 }) {
+  return (0, n.jsx)('div', {
+    style: { width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' },
+    children: a.map(([a, t], i) =>
+      (0, n.jsxs)(
+        'div',
+        {
+          style: { marginTop: i ? w(3.2) : 0, width: '100%' },
+          children: [
+            a &&
+              (0, n.jsx)(B, {
+                size: 2.5,
+                track: 0.38,
+                color: x,
+                delay: e + 0.5 * i,
+                style: { marginBottom: w(1) },
+                children: a,
+              }),
+            ...t.map((a, t) =>
+              (0, n.jsx)(
+                O,
+                {
+                  size: 3.5,
+                  delay: e + 0.5 * i + 0.15 + 0.08 * t,
+                  color: u,
+                  style: { lineHeight: 1.45, marginTop: t ? w(0.5) : 0 },
+                  children: a,
+                },
+                t,
+              ),
+            ),
+          ],
+        },
+        a || i,
       ),
     ),
   })
@@ -2018,6 +2102,13 @@ export default function () {
                 top: 13,
                 bottom: 15,
                 children: [
+                  (0, n.jsx)('img', {
+                    src: '/images/ganesh.svg',
+                    alt: 'Shri Ganesh',
+                    className: 'aa-r',
+                    draggable: !1,
+                    style: { ...$(0), width: w(17), height: 'auto', marginBottom: w(1.6) },
+                  }),
                   (0, n.jsx)(B, { size: 2.5, track: 0.24, color: x, delay: 0.1, children: '|| Shri Ganeshaya Namah ||' }),
                   (0, n.jsx)(B, {
                     size: 2.2,
@@ -2045,9 +2136,9 @@ export default function () {
                     children: 'Together with their families',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Jay Mandot', size: 6.8, delay: 1.9 }),
-                  (0, n.jsx)(X, { size: 9, delay: 2.6, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Pinal Mandovra', size: 6.8, delay: 3 }),
+                  (0, n.jsx)(H, { text: 'Jay', size: 7.6, delay: 1.9 }),
+                  (0, n.jsx)(X, { size: 9, delay: 2.3, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
+                  (0, n.jsx)(H, { text: 'Pinal', size: 7.6, delay: 2.6 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
@@ -2122,23 +2213,29 @@ export default function () {
                 ],
               }),
             }),
-            (0, n.jsx)(q, {
-              id: 'aa-schedule',
-              art: p.floral,
-              flip: 'x',
-              label: 'Mangalik Palon Ka Safar',
-              children: (0, n.jsxs)(J, {
-                top: 12,
-                bottom: 11,
-                wash: !0,
-                children: [
-                  (0, n.jsx)(B, { size: 2.6, track: 0.4, delay: 0.1, children: 'Mangalik Palon Ka Safar' }),
-                  (0, n.jsx)(X, { size: 8.4, delay: 0.3, children: 'Wedding Festivities' }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.6, gap: 2.6 }),
-                  (0, n.jsx)(ag, {}),
-                ],
-              }),
-            }),
+            ...['Day One', 'Day Two'].map((T, D) =>
+              (0, n.jsx)(
+                q,
+                {
+                  id: D ? 'aa-schedule-2' : 'aa-schedule',
+                  art: p.floral,
+                  flip: D ? void 0 : 'x',
+                  label: `Mangalik Palon Ka Safar · ${T}`,
+                  children: (0, n.jsxs)(J, {
+                    top: 14,
+                    bottom: 22,
+                    wash: !0,
+                    children: [
+                      (0, n.jsx)(B, { size: 2.6, track: 0.4, delay: 0.1, children: 'Mangalik Palon Ka Safar' }),
+                      (0, n.jsx)(X, { size: 9.4, delay: 0.3, children: T }),
+                      (0, n.jsx)(G, { w: 14, delay: 0.6, gap: 2.6 }),
+                      (0, n.jsx)(ag, { day: D }),
+                    ],
+                  }),
+                },
+                T,
+              ),
+            ),
             (0, n.jsx)(q, {
               id: 'aa-venue',
               art: p.landscape,
@@ -2197,8 +2294,24 @@ export default function () {
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Groom', 'Jay Mandot', 'Son of Sanjay Mandot & Nirmala Mandot', 1.9],
-                    ['Bride', 'Pinal Mandovra', 'Daughter of Pawan Mandovra & Indira Mandovra', 3.9],
+                    [
+                      'Groom',
+                      'Jay',
+                      [
+                        'Great-grandson of\nMrs. Sushila & Late Amritlal Mandot',
+                        'Son of\nMrs. Nirmala & Mr. Sanjay Mandot (Indore)',
+                      ],
+                      1.9,
+                    ],
+                    [
+                      'Bride',
+                      'Pinal',
+                      [
+                        'Great-granddaughter of\nMr. Ramanlalji &\nLate Mrs. Chandrakanta Mandovara',
+                        'Daughter of\nMr. Pawanji & Mrs. Indraji Mandovara (Depalpur)',
+                      ],
+                      3.6,
+                    ],
                   ].map(([a, e, t, i], r) =>
                     (0, n.jsxs)(
                       'div',
@@ -2214,16 +2327,55 @@ export default function () {
                             delay: i + 0.3,
                             style: { margin: `${w(0.9)} 0 ${w(0.3)}`, lineHeight: 1.3 },
                           }),
-                          (0, n.jsxs)(O, {
-                            size: 3.9,
-                            delay: i + 0.5 + 0.045 * e.length,
-                            children: t,
-                          }),
+                          ...t.map((t, l) =>
+                            (0, n.jsx)(
+                              O,
+                              {
+                                size: 3.7,
+                                delay: i + 0.5 + 0.2 * l,
+                                style: { marginTop: l ? w(1.2) : 0, lineHeight: 1.45, whiteSpace: 'pre-line' },
+                                children: t,
+                              },
+                              l,
+                            ),
+                          ),
                         ],
                       },
                       a,
                     ),
                   ),
+                ],
+              }),
+            }),
+            (0, n.jsx)(q, {
+              id: 'aa-requestee',
+              art: p.floral,
+              flip: 'x',
+              label: 'Heartfelt Requestee',
+              children: (0, n.jsxs)(J, {
+                top: 9,
+                bottom: 24,
+                wash: !0,
+                children: [
+                  (0, n.jsx)(X, { size: 8.4, delay: 0.2, children: 'Heartfelt Requestee' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.5, gap: 2.2 }),
+                  (0, n.jsx)(FamList, { delay: 0.7, items: fam1 }),
+                ],
+              }),
+            }),
+            (0, n.jsx)(q, {
+              id: 'aa-relatives',
+              art: p.floral,
+              label: 'With warm regards',
+              children: (0, n.jsxs)(J, {
+                top: 11,
+                bottom: 26,
+                wash: !0,
+                children: [
+                  (0, n.jsx)(B, { size: 3, track: 0.5, delay: 0.2, children: 'With' }),
+                  (0, n.jsx)(X, { size: 8.4, delay: 0.4, children: 'Warm Regards' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.7, gap: 2.2 }),
+                  (0, n.jsx)(FamList, { delay: 0.9, items: fam2 }),
                 ],
               }),
             }),
