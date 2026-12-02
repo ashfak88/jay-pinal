@@ -119,7 +119,8 @@ let N = (a) => Math.round(100 * a) / 100,
       tone: e % I.length,
     }))),
   L = `
-@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Alex+Brush&display=swap');
+.aa-gold{background:linear-gradient(105deg,#7a5410 0%,#a87a1c 16%,#c99a2e 30%,#ecc65a 42%,#b8861f 54%,#7a5410 68%,#b98a22 82%,#e0b448 92%,#8a6014 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent !important;-webkit-text-fill-color:transparent;-webkit-text-stroke:.022em #b88a22;padding:0 .08em .12em;filter:drop-shadow(0 1px 0 rgba(90,60,10,.55)) drop-shadow(0 2px 3px rgba(90,60,10,.3));animation:aa-foilsh 4s linear infinite}
 .aa-root,.aa-cover{--u:min(1vw,.4618vh)}
 @supports (height:1svh){.aa-root,.aa-cover{--u:min(1vw,.4618svh)}}
 .aa-root{background:${v};color:${u};overflow-x:hidden;-webkit-tap-highlight-color:transparent}
@@ -335,13 +336,14 @@ function H({
   color: s = u,
   weight: o = 500,
   caps: l = !0,
+  gold: g = !1,
   style: c,
 }) {
   return (0, n.jsx)('p', {
     'aria-label': a,
     style: {
-      fontFamily: j,
-      fontWeight: o,
+      fontFamily: g ? "'Alex Brush', 'Pinyon Script', cursive" : j,
+      fontWeight: g ? 400 : o,
       fontSize: w(e),
       letterSpacing: `${r}em`,
       paddingLeft: `${r}em`,
@@ -358,11 +360,11 @@ function H({
         'span',
         {
           'aria-hidden': !0,
-          className: 'aa-ch',
+          className: g ? 'aa-ch aa-gold' : 'aa-ch',
           style: {
             ...$(t + e * i),
             display: 'inline-block',
-            ...('&' === a ? { fontStyle: 'italic', fontWeight: 400, color: b } : null),
+            ...(!g && '&' === a ?{ fontStyle: 'italic', fontWeight: 400, color: b } : null),
           },
           children: ' ' === a ? ' ' : a,
         },
@@ -2145,9 +2147,9 @@ export default function () {
                     children: 'Together with their families',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Jay', size: 7.6, delay: 1.9 }),
+                  (0, n.jsx)(H, { text: 'Jay', size: 13, delay: 1.9, gold: !0, caps: !1, track: 0 }),
                   (0, n.jsx)(X, { size: 9, delay: 2.3, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Pinal', size: 7.6, delay: 2.6 }),
+                  (0, n.jsx)(H, { text: 'Pinal', size: 13, delay: 2.6, gold: !0, caps: !1, track: 0 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
@@ -2330,8 +2332,9 @@ export default function () {
                           (0, n.jsx)(B, { size: 2.5, track: 0.42, color: x, delay: i, children: a }),
                           (0, n.jsx)(H, {
                             text: e,
-                            size: 5.3,
+                            size: 9.5,
                             caps: !1,
+                            gold: !0,
                             track: 0,
                             delay: i + 0.3,
                             style: { margin: `${w(0.9)} 0 ${w(0.3)}`, lineHeight: 1.3 },
