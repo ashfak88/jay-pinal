@@ -1969,7 +1969,7 @@ let fam1 = [
         'Rahul – Henal Mandot',
         'Nanda Jain, Twinkle – Milankumar Parikh',
         'Mihika – Ketanji Toshniwal',
-        'Kenny – Saurabhji Parwal',
+        'Kenny – Saurabhji Porwal',
         'Priyanshi – Ayushji Lalwani',
       ],
     ],
